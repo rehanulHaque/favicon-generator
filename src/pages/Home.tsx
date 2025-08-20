@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { Image, Download, Settings } from "lucide-react";
+import { Image, Download, Settings, Instagram, Github } from "lucide-react";
 
 const Home: React.FC = () => {
   return (
@@ -119,8 +119,13 @@ const Home: React.FC = () => {
       </section>
 
       {/* Footer */}
-      <footer className="py-6 border-t text-center text-gray-600 text-sm">
-        © {new Date().getFullYear()} Favicon Generator. Built with React + TailwindCSS.
+      <footer className="py-6 border-t text-center text-gray-600 text-sm flex items-center justify-center">
+        
+          <div className="flex gap-2 items-center">
+            <p>Follow the creator</p>
+            <Link className="px-2" to="https://github.com/rehanulHaque/" target="_blank"><Github/> </Link>
+          <Link className="px-2" to="https://instagram.com/rehan_._cr/" target="_blank"><Instagram/> </Link>
+          </div>
       </footer>
     </div>
   );
